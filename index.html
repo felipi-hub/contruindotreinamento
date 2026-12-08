@@ -3014,6 +3014,296 @@
                 grid-template-columns: 1fr
             }
         }
+
+        .photo-section {
+            margin-top: 27px
+        }
+
+        .photo-section .section-head {
+            margin: 0 0 15px
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px
+        }
+
+        .photo-card {
+            background: #fff;
+            border: 1px solid #e7eee6;
+            border-radius: 13px;
+            padding: 13px;
+            min-width: 0
+        }
+
+        .photo-frame {
+            aspect-ratio: 4/3;
+            max-height: 300px;
+            border-radius: 9px;
+            background: linear-gradient(135deg, #e7f0e3, #f2f7ed);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block
+        }
+
+        .photo-placeholder {
+            text-align: center;
+            padding: 20px;
+            color: #76947b
+        }
+
+        .photo-placeholder>span {
+            height: 48px;
+            width: 48px;
+            border-radius: 14px;
+            background: #dbead6;
+            color: #4c8960;
+            display: grid;
+            place-items: center;
+            margin: 0 auto 11px
+        }
+
+        .photo-placeholder strong,
+        .photo-placeholder small {
+            display: block
+        }
+
+        .photo-placeholder strong {
+            font-size: 12px;
+            color: #3b6248
+        }
+
+        .photo-placeholder small {
+            font-size: 10px;
+            line-height: 1.5;
+            margin-top: 5px;
+            max-width: 200px
+        }
+
+        .photo-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 2px 10px
+        }
+
+        .photo-meta strong {
+            font: 800 13px Manrope, sans-serif
+        }
+
+        .photo-meta small {
+            color: #94a498;
+            font-size: 10px
+        }
+
+        .photo-actions {
+            display: flex;
+            gap: 7px
+        }
+
+        .photo-actions .btn-primary {
+            flex: 1;
+            min-width: 0
+        }
+
+        .photo-remove {
+            border: 1px solid #e2e9df;
+            background: #fff;
+            border-radius: 8px;
+            color: #9b7771;
+            width: 37px;
+            display: grid;
+            place-items: center;
+            flex: none
+        }
+
+        .photo-remove:hover {
+            background: #fff0ed;
+            color: #c76154
+        }
+
+        .photo-note {
+            color: #8a9c8c;
+            font-size: 10px;
+            line-height: 1.6;
+            margin: 12px 1px 0
+        }
+
+        .photo-compare-button {
+            padding: 9px 12px
+        }
+
+        .photo-modal {
+            width: min(94vw, 850px)
+        }
+
+        .compare-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            padding: 18px
+        }
+
+        .compare-grid figure {
+            margin: 0;
+            min-width: 0
+        }
+
+        .compare-grid img {
+            width: 100%;
+            height: min(55vh, 470px);
+            object-fit: contain;
+            background: #f1f4ef;
+            border-radius: 10px;
+            display: block
+        }
+
+        .compare-grid figcaption {
+            font-size: 11px;
+            color: #6d8973;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 9px
+        }
+
+        .photo-input {
+            display: none
+        }
+
+        html[data-theme="dark"] .photo-card {
+            background: #1b2b22;
+            border-color: #33463a
+        }
+
+        html[data-theme="dark"] .photo-frame {
+            background: linear-gradient(135deg, #243c2b, #304634)
+        }
+
+        html[data-theme="dark"] .photo-placeholder {
+            color: #9bb39e
+        }
+
+        html[data-theme="dark"] .photo-placeholder>span {
+            background: #31543a;
+            color: #c8e8c1
+        }
+
+        html[data-theme="dark"] .photo-placeholder strong,
+        html[data-theme="dark"] .photo-meta strong {
+            color: #e4f0e3
+        }
+
+        html[data-theme="dark"] .photo-meta small,
+        html[data-theme="dark"] .photo-note {
+            color: #a6b8a7
+        }
+
+        html[data-theme="dark"] .photo-remove {
+            background: #253d2d;
+            border-color: #405945;
+            color: #d6a7a0
+        }
+
+        html[data-theme="dark"] .compare-grid img {
+            background: #172a1d
+        }
+
+        html[data-theme="dark"] .compare-grid figcaption {
+            color: #b6d3b7
+        }
+
+        @media(max-width:700px) {
+            .photo-grid {
+                gap: 9px
+            }
+
+            .photo-card {
+                padding: 9px
+            }
+
+            .photo-frame {
+                aspect-ratio: 3/4;
+                max-height: none
+            }
+
+            .photo-meta {
+                display: block;
+                padding: 9px 1px
+            }
+
+            .photo-meta small {
+                display: block;
+                margin-top: 3px
+            }
+
+            .photo-actions .btn-primary {
+                font-size: 10px;
+                padding: 9px 6px
+            }
+
+            .photo-placeholder {
+                padding: 10px
+            }
+
+            .photo-placeholder>span {
+                height: 36px;
+                width: 36px;
+                margin-bottom: 7px
+            }
+
+            .photo-placeholder strong {
+                font-size: 11px
+            }
+
+            .photo-placeholder small {
+                font-size: 9px
+            }
+
+            .compare-grid {
+                gap: 7px;
+                padding: 12px
+            }
+
+            .compare-grid img {
+                height: min(50vh, 360px)
+            }
+        }
+
+        @media(max-width:390px) {
+            .photo-actions {
+                flex-wrap: wrap
+            }
+
+            .photo-actions .btn-primary {
+                width: 100%;
+                flex: auto
+            }
+
+            .photo-remove {
+                height: 31px;
+                width: 100%
+            }
+
+            .compare-grid {
+                grid-template-columns: 1fr
+            }
+
+            .compare-grid img {
+                height: 35vh
+            }
+        }
     </style>
 </head>
 
@@ -3027,6 +3317,7 @@
         };
         icons.sun = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
         icons.moon = '<path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5 8.6 8.6 0 1 0 20.5 14.3Z"/>';
+        icons.camera = '<path d="M4 7h4l1.5-2h5L16 7h4a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="3.5"/>';
         const ico = (name, size = '') => `<svg class="icon ${size}" viewBox="0 0 24 24" aria-hidden="true">${icons[name] || icons.info}</svg>`;
         const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
         const number = (value, digits = 1) => Number(value).toLocaleString('pt-BR', { minimumFractionDigits: digits, maximumFractionDigits: digits });
@@ -3055,10 +3346,10 @@
         ];
         const navs = [['overview', 'Visão geral', 'dashboard'], ['workouts', 'Meus treinos', 'dumbbell'], ['progress', 'Minha evolução', 'chart'], ['profile', 'Meu perfil', 'user']];
         let saved; try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') } catch { saved = {} }
-        const state = { profile: saved.profile || null, weights: Array.isArray(saved.weights) ? saved.weights : [], sessions: Array.isArray(saved.sessions) ? saved.sessions : [], mode: saved.mode === 'mass' ? 'mass' : 'lean', theme: saved.theme === 'dark' || saved.theme === 'light' ? saved.theme : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'), view: 'overview', selected: 'a', modal: null, mobile: false, error: '' };
+        const state = { profile: saved.profile || null, weights: Array.isArray(saved.weights) ? saved.weights : [], sessions: Array.isArray(saved.sessions) ? saved.sessions : [], photos: { before: typeof saved.photos?.before?.data === 'string' && saved.photos.before.data.startsWith('data:image/') ? saved.photos.before : null, after: typeof saved.photos?.after?.data === 'string' && saved.photos.after.data.startsWith('data:image/') ? saved.photos.after : null }, mode: saved.mode === 'mass' ? 'mass' : 'lean', theme: saved.theme === 'dark' || saved.theme === 'light' ? saved.theme : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'), view: 'overview', selected: 'a', modal: null, mobile: false, error: '' };
         document.documentElement.dataset.theme = state.theme;
         let workouts = baseWorkouts;
-        const persist = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ profile: state.profile, weights: state.weights, sessions: state.sessions, mode: state.mode, theme: state.theme })) } catch { alert('Não foi possível salvar no navegador. Verifique o espaço disponível.') } };
+        const persist = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ profile: state.profile, weights: state.weights, sessions: state.sessions, photos: state.photos, mode: state.mode, theme: state.theme })); return true } catch { alert('Não foi possível salvar no navegador. As fotos podem estar grandes demais ou o armazenamento estar cheio.'); return false } };
         const latest = () => [...state.weights].sort((a, b) => a.date.localeCompare(b.date) || a.id - b.id).at(-1);
         const bmi = () => { const w = latest()?.weight ?? state.profile?.start; return state.profile && w ? Number(w) / Math.pow(Number(state.profile.height) / 100, 2) : null };
         const bmiInfo = () => { const n = bmi(); return n === null ? ['Aguardando dados', 'neutral'] : n < 18.5 ? ['Abaixo do peso', 'attention'] : n < 25 ? ['Faixa adequada', 'good'] : n < 30 ? ['Sobrepeso', 'attention'] : ['Obesidade', 'attention'] };
@@ -3138,10 +3429,14 @@
         function overview() { const p = state.profile, l = latest(), weight = l ? Number(l.weight) : p ? Number(p.start) : null, target = p ? Number(p.target) : null, diff = p && weight !== null ? weight - Number(p.start) : 0, bi = bmi(), bs = bmiInfo(), done = weekSessions().filter(sameMode).map(s => s.key); return `${heading('SUA JORNADA COMEÇA AQUI', `Olá, ${esc(p?.name?.split(' ')[0] || 'vamos começar')}`, 'Um passo de cada vez. O importante é não parar.', `<button class="btn-outline mobile-icon-btn" onclick="app.open('weight')">${ico('plus')} Registrar peso</button>`)}<section class="hero"><div class="hero-photo"></div><div class="hero-shade"></div><div class="hero-body"><span class="hero-tag">SEU PLANO DE EVOLUÇÃO</span><h2>Mais forte a cada<br><em>novo começo.</em></h2><p>Treinos simples e consistentes para transformar sua rotina, ganhar força e cuidar de você.</p><button class="hero-btn" onclick="app.select('${nextWorkout().key}')">Ver meus treinos ${ico('up')}</button></div><div class="hero-count">01 / 03</div></section>${!p ? `<div class="setup"><div class="setup-icon">${ico('info', 'lg')}</div><div class="setup-text"><strong>Vamos conhecer seu ponto de partida?</strong><p>Preencha seu perfil para ver seu IMC, definir uma meta e acompanhar resultados reais.</p></div><button onclick="app.open('profile')">Configurar perfil ${ico('right', 'sm')}</button></div>` : ''}${p ? `<div class="personal-plan"><div class="plan-mark">${ico('settings', 'lg')}</div><div><span class="kicker">PLANO AJUSTADO AO SEU CORPO</span><strong>${planProfile().focus}</strong><p>Com base em ${number(planProfile().weight)} kg, ${number(p.height, 0)} cm e IMC ${number(planProfile().bmi)}. ${planProfile().note}</p></div><button onclick="app.go('workouts')">Ver plano ${ico('right', 'sm')}</button></div>` : ''}${p && !['yes', 'no'].includes(p.experience) ? `<div class="setup"><div class="setup-icon">${ico('dumbbell', 'lg')}</div><div class="setup-text"><strong>Você já treina na academia?</strong><p>Responda no seu perfil para receber a rotina certa para sua experiência.</p></div><button onclick="app.open('profile')">Responder agora ${ico('right', 'sm')}</button></div>` : ''}<div class="section-head"><div><span class="kicker">SEU RESUMO</span><h2>De olho no progresso</h2></div><span class="muted">Atualizado com seus registros</span></div><div class="stats">${stat('scale', 'mint', 'Peso atual', weight !== null ? number(weight) : '--', 'kg', diff ? `${diff < 0 ? '↓' : '↑'} ${number(Math.abs(diff))} kg desde o início` : 'Seu ponto de partida')}${stat('heart', 'peach', 'Índice de massa corporal', bi ? number(bi) : '--', 'IMC', `<span class="dot ${bs[1]}"></span>${bs[0]}`)}${stat('dumbbell', 'lavender', 'Treinos nesta semana', weekSessions().length, `/ ${p?.goal || 3}`, weekSessions().length ? 'Continue nesse ritmo!' : 'Seu primeiro treino te espera')}${stat('target', 'yellow', 'Minha meta de peso', target !== null ? number(target) : '--', 'kg', target !== null && weight !== null ? `${number(Math.abs(weight - target))} kg ${weight > target ? 'até a meta' : 'da sua meta'}` : 'Defina uma meta para começar')}</div><div class="grid-main"><section class="panel panel-pad"><div class="panel-head"><div><span class="kicker">ACOMPANHAMENTO</span><h2>Evolução do peso</h2><p>Seu caminho, registrado passo a passo.</p></div><button class="btn-small" onclick="app.go('progress')">Ver detalhes ${ico('right', 'sm')}</button></div>${chart()}<div class="chart-bottom"><span><i class="legend"></i>Peso registrado (kg)</span><button onclick="app.open('weight')">+ Adicionar registro</button></div></section><section class="panel panel-pad"><div class="panel-head"><div><span class="kicker">ROTINA SEMANAL</span><h2>Seus treinos</h2><p>Um plano feito para começar bem.</p></div><span style="color:#7c9b80">${ico('calendar')}</span></div><div style="margin-top:13px">${workouts.map(w => `<button class="week-row" onclick="app.select('${w.key}')"><div class="letter ${w.color}">${w.letter}</div><div class="week-text"><span>${w.day}</span><strong>${w.title}</strong><small>${w.focus}</small></div>${done.includes(w.key) ? `<span class="done">${ico('check', 'sm')}</span>` : ico('chevron')}</button>`).join('')}</div><button class="text-link" onclick="app.go('workouts')">Explorar meu plano ${ico('right', 'sm')}</button></section></div><div class="bottom-grid"><div class="quote"><div class="quote-icon">${ico('lightning', 'lg')}</div><div><strong>Consistência supera intensidade.</strong><span>Comece leve, respeite seus limites e celebre cada conquista.</span></div></div><div class="health-note">${ico('info')}<span>Seu plano é um ponto de partida. Conte com a orientação de um profissional de educação física.</span></div></div>` }
         function workoutPage() { const w = selectedWorkout(), done = weekSessions().filter(sameMode).map(s => s.key); return `${heading('TREINE NO SEU RITMO', 'Seu plano de treinos', 'Três dias por semana para construir força e criar o hábito.', `<span class="btn-outline" style="background:#eaf3e6;border:0;color:#44865c;font-size:11px">${ico('calendar', 'sm')} 3 dias por semana</span>`)}<div class="mode-grid"><button class="mode-card ${state.mode === 'mass' ? 'active' : ''}" onclick="app.setMode('mass')" aria-pressed="${state.mode === 'mass'}"><span class="mode-icon">${ico('dumbbell', 'lg')}</span><span class="mode-content"><strong>Ganhar massa muscular</strong><small>Hipertrofia: mais exercícios e volume de força, com cardio curto de aquecimento.</small></span>${state.mode === 'mass' ? `<span class="mode-check">${ico('check', 'sm')}</span>` : ''}</button><button class="mode-card ${state.mode === 'lean' ? 'active' : ''}" onclick="app.setMode('lean')" aria-pressed="${state.mode === 'lean'}"><span class="mode-icon">${ico('pulse', 'lg')}</span><span class="mode-content"><strong>Ganhar massa magra</strong><small>Recomposição: musculação com cardio moderado para força e condicionamento.</small></span>${state.mode === 'lean' ? `<span class="mode-check">${ico('check', 'sm')}</span>` : ''}</button></div><p class="mode-explainer">Os dois planos trabalham os músculos. A diferença aqui é a ênfase do treino; alimentação e descanso também influenciam seus resultados.</p><div class="workout-intro"><div><span class="hero-tag">${planProfile().label}</span><h2>${planProfile().focus}</h2><p>${planProfile().note} Alterne os treinos com ao menos um dia de descanso.</p></div><div class="intro-number">03<span>DIAS / SEMANA</span></div></div>${state.profile ? `<div class="plan-details"><div class="plan-detail"><span>PESO ATUAL</span><strong>${number(planProfile().weight)} kg</strong><small>Atualizado a cada pesagem</small></div><div class="plan-detail"><span>IMC DE REFERÊNCIA</span><strong>${number(planProfile().bmi)} · ${bmiInfo()[0]}</strong><small>Calculado com sua altura</small></div><div class="plan-detail"><span>FOCO DESTA ROTINA</span><strong>${planProfile().label}</strong><small>${planProfile().cardio} min de cardio por treino</small></div><div class="plan-detail"><span>SUA EXPERIÊNCIA</span><strong>${state.profile.experience === 'yes' ? 'Já treina' : 'Iniciante'}</strong><small><button type="button" onclick="app.open('profile')" style="color:#4c9362;text-decoration:underline">Alterar resposta</button></small></div></div>` : `<div class="setup"><div class="setup-icon">${ico('info', 'lg')}</div><div class="setup-text"><strong>Personalize seus treinos</strong><p>Informe seu peso, altura e meta para adaptar o plano antes de começar.</p></div><button onclick="app.open('profile')">Configurar perfil ${ico('right', 'sm')}</button></div>`}<p class="plan-safety">ⓘ A carga de cada aparelho não pode ser calculada apenas pelo seu peso. Comece leve, priorize a técnica e peça ao instrutor para ajustar a carga à sua força.</p>${progressionPanel()}<div class="section-head"><div><span class="kicker">SUA SEMANA</span><h2>Escolha um treino</h2></div></div><div class="workout-tabs">${workouts.map(t => `<button class="workout-tab ${t.key === w.key ? 'selected' : ''}" onclick="app.select('${t.key}')"><span class="letter ${t.color}">${t.letter}</span><span><small>${t.day}</small><strong>${t.title}</strong></span>${done.includes(t.key) ? `<span style="color:#3b9563">${ico('check')}</span>` : ''}</button>`).join('')}</div><div class="panel workout-detail"><div class="detail-head"><div><span class="kicker">TREINO ${w.letter} · ${w.day}</span><h2>${w.title}</h2><p>${w.focus} · ${planProfile().level === 'jointCare' ? '35–45' : state.mode === 'mass' ? '50–60' : '45–55'} min · ${w.exercises.length} exercícios</p></div><button class="btn-primary" onclick="app.open('session')">${ico('plus', 'sm')} Registrar treino</button></div><div class="exercise-heading"><span>EXERCÍCIO / EQUIPAMENTO</span><span>SÉRIES</span><span>REPETIÇÕES</span></div>${w.exercises.map((e, i) => `<div class="exercise-row"><div class="exercise-number">${String(i + 1).padStart(2, '0')}</div><div class="exercise-info"><strong>${e[0]}</strong><span>${e[1]}</span><small>ⓘ ${e[4]}</small></div><div class="exercise-sets">${e[2]} séries</div><div class="exercise-reps">${e[3]}</div></div>`).join('')}<div class="detail-foot">ⓘ &nbsp;Descanse de 60 a 90 segundos entre as séries. Concentre-se na execução antes de aumentar a carga.</div></div><div class="section-head" style="margin-top:32px"><div><span class="kicker">SEUS REGISTROS</span><h2>Treinos realizados</h2></div></div>${state.sessions.length ? `<div class="panel">${[...state.sessions].reverse().map(s => { const t = workouts.find(x => x.key === s.key) || workouts[0]; return `<div class="history-row"><div class="history-icon ${t.color}">${ico('dumbbell')}</div><div class="history-info"><strong>${esc(s.title || t.title)}</strong><span>${s.mode === 'mass' ? 'Massa muscular · ' : s.mode === 'lean' ? 'Massa magra · ' : ''}${s.phase ? `${esc(s.phase)} · ` : ''}${fullDate(s.date)} · ${s.logs.length} exercícios</span></div><span style="display:flex;align-items:center;gap:5px;color:#819987;font-size:10px">${ico('clock', 'sm')}${s.duration} min</span><button class="delete-btn" title="Excluir treino" aria-label="Excluir treino" onclick="app.remove('session',${s.id})">${ico('trash', 'sm')}</button></div>` }).join('')}</div>` : `<div class="empty-list">Seus treinos concluídos aparecerão aqui. Que tal começar hoje?</div>`}` }
         function progressPage() { const p = state.profile, l = latest(), w = l?.weight ?? p?.start; return `${heading('CADA PASSO CONTA', 'Minha evolução', 'Acompanhe sua trajetória e valorize cada conquista.', `<button class="btn-primary mobile-icon-btn" onclick="app.open('weight')">${ico('plus', 'sm')} Registrar peso</button>`)}<div class="progress-summary"><div><span>PESO INICIAL</span><strong>${p ? number(p.start) : '--'} <small>kg</small></strong></div>${ico('right', 'lg')}<div><span>PESO ATUAL</span><strong>${w ? number(w) : '--'} <small>kg</small></strong></div>${ico('right', 'lg')}<div><span>MINHA META</span><strong>${p ? number(p.target) : '--'} <small>kg</small></strong></div></div><div class="panel" style="padding:24px;margin-top:18px"><div class="panel-head"><div><span class="kicker">SUA TRAJETÓRIA</span><h2>Evolução do peso</h2><p>Visualize seus registros mais recentes.</p></div><span class="muted"><i class="legend"></i>Peso em kg</span></div>${chart(true)}</div><div class="progress-lower"><section class="panel records-panel"><div class="panel-head"><div><span class="kicker">HISTÓRICO</span><h2>Registros de peso</h2></div><span class="muted">${state.weights.length} registros</span></div>${state.weights.length ? `<div class="record-list">${[...state.weights].sort((a, b) => b.date.localeCompare(a.date) || b.id - a.id).map((x, i) => `<div class="record-row"><div class="history-icon green">${ico('scale')}</div><div><strong>${number(x.weight)} kg</strong><span>${fullDate(x.date)}</span></div>${i === 0 ? '<span class="latest">Mais recente</span>' : ''}<button class="delete-btn" title="Excluir pesagem" aria-label="Excluir pesagem" onclick="app.remove('weight',${x.id})">${ico('trash', 'sm')}</button></div>`).join('')}</div>` : '<div class="empty-list" style="margin-top:16px">Ainda não há pesagens registradas.</div>'}</section><section class="insight"><div class="tip-icon" style="width:42px;height:42px;background:#ffffff1c;color:#d7ec92;margin-bottom:30px">${ico('heart', 'lg')}</div><span class="kicker" style="color:#c8e88a">LEMBRETE IMPORTANTE</span><h2>Seu valor vai além dos números.</h2><p>O peso é só uma parte da sua jornada. Sua força, disposição e bem-estar também são conquistas importantes.</p></section></div>` }
-        function profilePage() { const p = state.profile, bi = bmi(), bs = bmiInfo(); return `${heading('SEU PONTO DE PARTIDA', 'Meu perfil', 'Suas informações ajudam a acompanhar sua jornada.', `<button class="btn-primary mobile-icon-btn" onclick="app.open('profile')">${ico('settings', 'sm')} ${p ? 'Editar perfil' : 'Criar perfil'}</button>`)}<div class="profile-grid" style="margin-top:0"><section class="panel" style="overflow:hidden"><div class="profile-cover"></div><div class="profile-identity"><div class="profile-avatar">${p ? esc(p.name.charAt(0).toUpperCase()) : ico('user', 'lg')}</div><div><h2>${p ? esc(p.name) : 'Sua jornada começa aqui'}</h2><p>${p ? 'Construindo hábitos mais fortes, um dia de cada vez.' : 'Configure seu perfil para começar.'}</p></div></div><div class="profile-facts"><div><span>ALTURA</span><strong>${p ? `${number(p.height, 0)} cm` : '--'}</strong></div><div><span>PESO INICIAL</span><strong>${p ? `${number(p.start)} kg` : '--'}</strong></div><div><span>META DE PESO</span><strong>${p ? `${number(p.target)} kg` : '--'}</strong></div><div><span>META SEMANAL</span><strong>${p ? `${p.goal} treinos` : '--'}</strong></div><div><span>EXPERIÊNCIA NA ACADEMIA</span><strong>${p?.experience === 'yes' ? 'Já treina' : p?.experience === 'no' ? 'Iniciante' : 'Não informado'}</strong></div></div><button class="profile-edit" onclick="app.open('profile')">${ico('settings', 'sm')} Editar minhas informações <span style="margin-left:auto">${ico('right', 'sm')}</span></button></section><section class="panel bmi-panel"><div class="stat-icon mint" style="width:44px;height:44px;margin-bottom:24px">${ico('pulse', 'lg')}</div><span class="kicker">INDICADOR DE SAÚDE</span><h2 style="font-size:19px;font-weight:800;margin:7px 0 0">Seu IMC</h2><div class="bmi-number">${bi ? number(bi) : '--'}</div><div class="bmi-badge ${bs[1]}"><span class="dot ${bs[1]}"></span>${bs[0]}</div><div class="bmi-scale"><div></div><div></div><div></div><div></div></div><div class="bmi-scale-labels"><span>18,5</span><span>25</span><span>30</span></div><p style="color:#9aa99d;font-size:10px;line-height:1.7;border-top:1px solid #eef1ec;padding-top:17px;margin-top:20px">O IMC é uma referência geral calculada a partir do peso e altura. Ele não distingue massa muscular de gordura e não substitui uma avaliação profissional.</p></section></div><div class="advice"><div class="tip-icon" style="flex:none">${ico('spark')}</div><div><strong style="font-size:12px">Seu caminho é único.</strong><p>Para perder gordura e ganhar força com segurança, combine musculação, movimento regular, alimentação adequada e descanso. Procure profissionais para orientações individualizadas.</p></div></div>` }
-        function modal() { if (!state.modal) return ''; const p = state.profile, type = state.modal, w = selectedWorkout(), title = type === 'profile' ? (p ? 'Editar meu perfil' : 'Vamos começar?') : type === 'weight' ? 'Registrar peso' : `Registrar treino ${w.letter}`, subtitle = type === 'profile' ? 'Preencha seus dados para personalizar sua jornada.' : type === 'weight' ? 'Acompanhe seu progresso no seu ritmo.' : 'Anote as séries, repetições e cargas que você fez.'; let fields = ''; if (type === 'profile') fields = `<label>Seu nome<input name="name" required maxlength="60" placeholder="Como podemos te chamar?" value="${esc(p?.name || '')}"></label><div class="form-two"><label>Altura (cm)<input name="height" required type="number" min="100" max="230" step="0.1" placeholder="Ex.: 170" value="${esc(p?.height || '')}"></label><label>Peso inicial (kg)<input name="start" required type="number" min="30" max="350" step="0.1" placeholder="Ex.: 85" value="${esc(p?.start || '')}"></label></div><div class="form-two"><label>Meta de peso (kg)<input name="target" required type="number" min="30" max="350" step="0.1" placeholder="Ex.: 75" value="${esc(p?.target || '')}"></label><label>Treinos por semana<select name="goal">${[1, 2, 3, 4, 5, 6, 7].map(n => `<option value="${n}" ${Number(p?.goal || 3) === n ? 'selected' : ''}>${n} ${n === 1 ? 'treino' : 'treinos'}</option>`).join('')}</select></label></div><label>Você já treina na academia?<select name="experience" required><option value="" disabled ${!p?.experience ? 'selected' : ''}>Selecione uma resposta</option><option value="no" ${p?.experience === 'no' ? 'selected' : ''}>Não, estou começando agora</option><option value="yes" ${p?.experience === 'yes' ? 'selected' : ''}>Sim, já treino e conheço os aparelhos</option></select></label><p class="form-hint">ⓘ &nbsp;Sua resposta muda os exercícios e o volume inicial. O IMC é só uma referência geral, não um diagnóstico.</p>`; if (type === 'weight') fields = `<label>Peso atual (kg)<input name="weight" required autofocus type="number" min="30" max="350" step="0.1" placeholder="Ex.: 82,5" value="${esc(latest()?.weight || p?.start || '')}"></label><label>Data da pesagem<input name="date" required type="date" max="${localDate()}" value="${localDate()}"></label><p class="form-hint">ⓘ &nbsp;Pesar-se sempre em condições parecidas ajuda a perceber tendências.</p>`; if (type === 'session') fields = `<div>${w.exercises.map((e, i) => `<div class="session-exercise"><div class="session-exercise-title"><span>${String(i + 1).padStart(2, '0')}</span><strong>${e[0]}</strong></div><div class="session-fields"><label>Séries<input required name="sets-${i}" type="number" min="1" max="20" value="${e[2]}"></label><label>Reps / min<input required name="reps-${i}" type="number" min="1" max="100" value="${parseInt(e[3])}"></label><label>Carga (kg)<input required name="load-${i}" type="number" min="0" max="500" step="0.5" value="0"></label></div></div>`).join('')}</div><div class="form-two"><label>Duração total (min)<input required name="duration" type="number" min="1" max="300" value="${planProfile().level === 'jointCare' ? 40 : state.mode === 'mass' ? 55 : 50}"></label></div><label>Observações (opcional)<textarea name="notes" rows="2" maxlength="500" placeholder="Como você se sentiu?"></textarea></label>`; return `<div class="modal-shade" onclick="if(event.target===this)app.close()"><div class="modal" role="dialog" aria-modal="true" aria-label="${title}"><div class="modal-head"><div><h2>${title}</h2><p>${subtitle}</p></div><button class="modal-close" onclick="app.close()" aria-label="Fechar">×</button></div><form class="modal-form" onsubmit="app.submit(event)">${fields}${state.error ? `<p class="form-error">${esc(state.error)}</p>` : ''}<button class="btn-primary" style="width:100%;padding:13px;margin-top:2px" type="submit">${type === 'profile' ? (p ? 'Salvar alterações' : 'Começar minha jornada') : type === 'weight' ? 'Salvar pesagem' : 'Concluir e salvar treino'} ${ico('check', 'sm')}</button></form></div></div>` }
+        function photoSection() {
+            const card = (kind, title) => { const photo = state.photos[kind]; return `<div class="photo-card"><div class="photo-frame">${photo ? `<img src="${esc(photo.data)}" alt="Foto de ${title.toLowerCase()} da evolução">` : `<div class="photo-placeholder"><span>${ico('camera', 'lg')}</span><strong>Sem foto de ${title.toLowerCase()}</strong><small>${kind === 'before' ? 'Registre seu ponto de partida.' : 'Adicione quando quiser comparar sua evolução.'}</small></div>`}</div><div class="photo-meta"><strong>${title}</strong><small>${photo ? fullDate(photo.date) : 'Aguardando foto'}</small></div><div class="photo-actions"><button type="button" class="btn-primary" onclick="app.uploadPhoto('${kind}')">${ico(photo ? 'camera' : 'plus', 'sm')} ${photo ? 'Trocar foto' : `Adicionar foto de ${title.toLowerCase()}`}</button>${photo ? `<button type="button" class="photo-remove" onclick="app.removePhoto('${kind}')" aria-label="Remover foto de ${title.toLowerCase()}" title="Remover foto">${ico('trash', 'sm')}</button>` : ''}</div><input class="photo-input" id="photo-${kind}" type="file" accept="image/*" onchange="app.savePhoto(event,'${kind}')" aria-label="Selecionar foto de ${title.toLowerCase()}"></div>` };
+            return `<section class="photo-section"><div class="section-head"><div><span class="kicker">SUA EVOLUÇÃO VISUAL</span><h2>Fotos de antes e depois</h2></div>${state.photos.before && state.photos.after ? `<button class="btn-outline photo-compare-button" onclick="app.open('compare')">${ico('camera', 'sm')} Ver lado a lado</button>` : ''}</div><div class="photo-grid">${card('before', 'Antes')}${card('after', 'Depois')}</div><p class="photo-note">ⓘ Tire as fotos em condições parecidas de luz e posição. As imagens são reduzidas e ficam somente neste navegador; não são enviadas para nenhum servidor.</p></section>`;
+        }
+        function profilePage() { const p = state.profile, bi = bmi(), bs = bmiInfo(); return `${heading('SEU PONTO DE PARTIDA', 'Meu perfil', 'Suas informações ajudam a acompanhar sua jornada.', `<button class="btn-primary mobile-icon-btn" onclick="app.open('profile')">${ico('settings', 'sm')} ${p ? 'Editar perfil' : 'Criar perfil'}</button>`)}<div class="profile-grid" style="margin-top:0"><section class="panel" style="overflow:hidden"><div class="profile-cover"></div><div class="profile-identity"><div class="profile-avatar">${p ? esc(p.name.charAt(0).toUpperCase()) : ico('user', 'lg')}</div><div><h2>${p ? esc(p.name) : 'Sua jornada começa aqui'}</h2><p>${p ? 'Construindo hábitos mais fortes, um dia de cada vez.' : 'Configure seu perfil para começar.'}</p></div></div><div class="profile-facts"><div><span>ALTURA</span><strong>${p ? `${number(p.height, 0)} cm` : '--'}</strong></div><div><span>PESO INICIAL</span><strong>${p ? `${number(p.start)} kg` : '--'}</strong></div><div><span>META DE PESO</span><strong>${p ? `${number(p.target)} kg` : '--'}</strong></div><div><span>META SEMANAL</span><strong>${p ? `${p.goal} treinos` : '--'}</strong></div><div><span>EXPERIÊNCIA NA ACADEMIA</span><strong>${p?.experience === 'yes' ? 'Já treina' : p?.experience === 'no' ? 'Iniciante' : 'Não informado'}</strong></div></div><button class="profile-edit" onclick="app.open('profile')">${ico('settings', 'sm')} Editar minhas informações <span style="margin-left:auto">${ico('right', 'sm')}</span></button></section><section class="panel bmi-panel"><div class="stat-icon mint" style="width:44px;height:44px;margin-bottom:24px">${ico('pulse', 'lg')}</div><span class="kicker">INDICADOR DE SAÚDE</span><h2 style="font-size:19px;font-weight:800;margin:7px 0 0">Seu IMC</h2><div class="bmi-number">${bi ? number(bi) : '--'}</div><div class="bmi-badge ${bs[1]}"><span class="dot ${bs[1]}"></span>${bs[0]}</div><div class="bmi-scale"><div></div><div></div><div></div><div></div></div><div class="bmi-scale-labels"><span>18,5</span><span>25</span><span>30</span></div><p style="color:#9aa99d;font-size:10px;line-height:1.7;border-top:1px solid #eef1ec;padding-top:17px;margin-top:20px">O IMC é uma referência geral calculada a partir do peso e altura. Ele não distingue massa muscular de gordura e não substitui uma avaliação profissional.</p></section></div>${photoSection()}<div class="advice"><div class="tip-icon" style="flex:none">${ico('spark')}</div><div><strong style="font-size:12px">Seu caminho é único.</strong><p>Para perder gordura e ganhar força com segurança, combine musculação, movimento regular, alimentação adequada e descanso. Procure profissionais para orientações individualizadas.</p></div></div>` }
+        function modal() { if (!state.modal) return ''; if (state.modal === 'compare') { if (!state.photos.before || !state.photos.after) return ''; return `<div class="modal-shade" onclick="if(event.target===this)app.close()"><div class="modal photo-modal" role="dialog" aria-modal="true" aria-label="Comparação das fotos de antes e depois"><div class="modal-head"><div><h2>Sua evolução em fotos</h2><p>Compare os dois momentos, no seu próprio ritmo.</p></div><button class="modal-close" onclick="app.close()" aria-label="Fechar">×</button></div><div class="compare-grid"><figure><img src="${esc(state.photos.before.data)}" alt="Foto de antes"><figcaption>ANTES · ${dateLabel(state.photos.before.date)}</figcaption></figure><figure><img src="${esc(state.photos.after.data)}" alt="Foto de depois"><figcaption>DEPOIS · ${dateLabel(state.photos.after.date)}</figcaption></figure></div></div></div>` } const p = state.profile, type = state.modal, w = selectedWorkout(), title = type === 'profile' ? (p ? 'Editar meu perfil' : 'Vamos começar?') : type === 'weight' ? 'Registrar peso' : `Registrar treino ${w.letter}`, subtitle = type === 'profile' ? 'Preencha seus dados para personalizar sua jornada.' : type === 'weight' ? 'Acompanhe seu progresso no seu ritmo.' : 'Anote as séries, repetições e cargas que você fez.'; let fields = ''; if (type === 'profile') fields = `<label>Seu nome<input name="name" required maxlength="60" placeholder="Como podemos te chamar?" value="${esc(p?.name || '')}"></label><div class="form-two"><label>Altura (cm)<input name="height" required type="number" min="100" max="230" step="0.1" placeholder="Ex.: 170" value="${esc(p?.height || '')}"></label><label>Peso inicial (kg)<input name="start" required type="number" min="30" max="350" step="0.1" placeholder="Ex.: 85" value="${esc(p?.start || '')}"></label></div><div class="form-two"><label>Meta de peso (kg)<input name="target" required type="number" min="30" max="350" step="0.1" placeholder="Ex.: 75" value="${esc(p?.target || '')}"></label><label>Treinos por semana<select name="goal">${[1, 2, 3, 4, 5, 6, 7].map(n => `<option value="${n}" ${Number(p?.goal || 3) === n ? 'selected' : ''}>${n} ${n === 1 ? 'treino' : 'treinos'}</option>`).join('')}</select></label></div><label>Você já treina na academia?<select name="experience" required><option value="" disabled ${!p?.experience ? 'selected' : ''}>Selecione uma resposta</option><option value="no" ${p?.experience === 'no' ? 'selected' : ''}>Não, estou começando agora</option><option value="yes" ${p?.experience === 'yes' ? 'selected' : ''}>Sim, já treino e conheço os aparelhos</option></select></label><p class="form-hint">ⓘ &nbsp;Sua resposta muda os exercícios e o volume inicial. O IMC é só uma referência geral, não um diagnóstico.</p>`; if (type === 'weight') fields = `<label>Peso atual (kg)<input name="weight" required autofocus type="number" min="30" max="350" step="0.1" placeholder="Ex.: 82,5" value="${esc(latest()?.weight || p?.start || '')}"></label><label>Data da pesagem<input name="date" required type="date" max="${localDate()}" value="${localDate()}"></label><p class="form-hint">ⓘ &nbsp;Pesar-se sempre em condições parecidas ajuda a perceber tendências.</p>`; if (type === 'session') fields = `<div>${w.exercises.map((e, i) => `<div class="session-exercise"><div class="session-exercise-title"><span>${String(i + 1).padStart(2, '0')}</span><strong>${e[0]}</strong></div><div class="session-fields"><label>Séries<input required name="sets-${i}" type="number" min="1" max="20" value="${e[2]}"></label><label>Reps / min<input required name="reps-${i}" type="number" min="1" max="100" value="${parseInt(e[3])}"></label><label>Carga (kg)<input required name="load-${i}" type="number" min="0" max="500" step="0.5" value="0"></label></div></div>`).join('')}</div><div class="form-two"><label>Duração total (min)<input required name="duration" type="number" min="1" max="300" value="${planProfile().level === 'jointCare' ? 40 : state.mode === 'mass' ? 55 : 50}"></label></div><label>Observações (opcional)<textarea name="notes" rows="2" maxlength="500" placeholder="Como você se sentiu?"></textarea></label>`; return `<div class="modal-shade" onclick="if(event.target===this)app.close()"><div class="modal" role="dialog" aria-modal="true" aria-label="${title}"><div class="modal-head"><div><h2>${title}</h2><p>${subtitle}</p></div><button class="modal-close" onclick="app.close()" aria-label="Fechar">×</button></div><form class="modal-form" onsubmit="app.submit(event)">${fields}${state.error ? `<p class="form-error">${esc(state.error)}</p>` : ''}<button class="btn-primary" style="width:100%;padding:13px;margin-top:2px" type="submit">${type === 'profile' ? (p ? 'Salvar alterações' : 'Começar minha jornada') : type === 'weight' ? 'Salvar pesagem' : 'Concluir e salvar treino'} ${ico('check', 'sm')}</button></form></div></div>` }
         function render() { workouts = buildWorkouts(); const p = state.profile, active = navs.find(n => n[0] === state.view); document.getElementById('app').innerHTML = `<div class="shell"><aside class="sidebar ${state.mobile ? 'open' : ''}"><div class="brand"><div class="brand-mark">${ico('pulse', 'lg')}</div><div class="brand-name">pulso<b>.</b><small>SEU ESPAÇO FITNESS</small></div></div><div class="nav-caption">MENU PRINCIPAL</div><nav aria-label="Navegação principal">${navs.map(n => `<button class="nav-item ${state.view === n[0] ? 'active' : ''}" onclick="app.go('${n[0]}')">${ico(n[2])}<span>${n[1]}</span>${state.view === n[0] ? '<span class="nav-dot"></span>' : ''}</button>`).join('')}</nav><div class="sidebar-bottom"><div class="tip-box"><div class="tip-icon">${ico('spark', 'sm')}</div><strong>O segredo é continuar.</strong><p>Cada treino é um passo na direção da sua melhor versão.</p><span>UM DIA DE CADA VEZ ${ico('right', 'sm')}</span></div><div class="side-profile" role="button" tabindex="0" onclick="app.go('profile')" onkeydown="if(event.key==='Enter')app.go('profile')"><div class="avatar">${p ? esc(p.name.charAt(0).toUpperCase()) : ico('user')}</div><div class="side-profile-text"><strong>${p ? esc(p.name) : 'Seu perfil'}</strong><small>${p ? 'Minha jornada' : 'Comece por aqui'}</small></div>${ico('chevron', 'sm')}</div></div></aside><div class="mobile-shade ${state.mobile ? 'visible' : ''}" onclick="app.toggleMenu()"></div><main class="main"><header class="topbar"><button class="mobile-menu" onclick="app.toggleMenu()" aria-label="Abrir menu">${ico('menu', 'lg')}</button><div class="breadcrumb">PULSO ${ico('chevron', 'sm')} <span>${active[1]}</span></div><div class="top-right"><button class="theme-toggle" type="button" onclick="app.toggleTheme()" title="${state.theme === 'dark' ? 'Ativar tema claro' : 'Ativar tema escuro'}" aria-label="${state.theme === 'dark' ? 'Ativar tema claro' : 'Ativar tema escuro'}" aria-pressed="${state.theme === 'dark'}">${ico(state.theme === 'dark' ? 'sun' : 'moon')}</button><div class="top-date">${ico('calendar', 'sm')}<span>${new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date())}</span></div><div class="top-avatar" onclick="app.go('profile')" role="button" tabindex="0" aria-label="Meu perfil">${p ? esc(p.name.charAt(0).toUpperCase()) : ico('user', 'sm')}</div></div></header><div class="content">${state.view === 'overview' ? overview() : state.view === 'workouts' ? workoutPage() : state.view === 'progress' ? progressPage() : profilePage()}<footer class="footer"><span>© ${new Date().getFullYear()} pulso. Feito para acompanhar seu progresso.</span><span>Um passo de cada vez. ♥</span></footer></div></main></div>${modal()}`; document.body.style.overflow = state.modal ? 'hidden' : '' }
-        const app = { go(view) { state.view = view; state.mobile = false; render(); window.scrollTo({ top: 0, behavior: 'smooth' }) }, select(key) { state.selected = key; this.go('workouts') }, setMode(mode) { if (mode !== 'mass' && mode !== 'lean') return; state.mode = mode; state.selected = 'a'; persist(); render() }, toggleMenu() { state.mobile = !state.mobile; render() }, toggleTheme() { state.theme = state.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = state.theme; persist(); render() }, open(type) { state.error = ''; state.modal = type; render() }, close() { state.modal = null; state.error = ''; render() }, remove(type, id) { if (!confirm('Excluir este registro?')) return; if (type === 'weight') state.weights = state.weights.filter(x => x.id !== id); else state.sessions = state.sessions.filter(x => x.id !== id); persist(); render() }, submit(event) { event.preventDefault(); const f = new FormData(event.target), type = state.modal; state.error = ''; if (type === 'profile') { const name = String(f.get('name') || '').trim().slice(0, 60), height = Number(f.get('height')), start = Number(f.get('start')), target = Number(f.get('target')), goal = Number(f.get('goal')), experience = String(f.get('experience') || ''); if (!name || height < 100 || height > 230 || start < 30 || start > 350 || target < 30 || target > 350 || goal < 1 || goal > 7 || !['yes', 'no'].includes(experience)) { state.error = 'Confira os dados do seu perfil e informe se você já treina.'; render(); return } if (!state.profile) state.weights.push({ id: Date.now(), weight: start, date: localDate() }); state.profile = { name, height, start, target, goal, experience } } else if (type === 'weight') { const weight = Number(f.get('weight')), date = String(f.get('date') || ''); if (weight < 30 || weight > 350 || !/^\d{4}-\d{2}-\d{2}$/.test(date) || date > localDate()) { state.error = 'Informe um peso e uma data válidos.'; render(); return } state.weights.push({ id: Date.now(), weight, date }) } else if (type === 'session') { const w = selectedWorkout(), duration = Number(f.get('duration')), logs = w.exercises.map((e, i) => ({ name: e[0], sets: Number(f.get('sets-' + i)), reps: Number(f.get('reps-' + i)), weight: Number(f.get('load-' + i)) })); if (duration < 1 || duration > 300 || logs.some(x => x.sets < 1 || x.sets > 20 || x.reps < 1 || x.reps > 100 || x.weight < 0 || x.weight > 500)) { state.error = 'Confira os dados do treino.'; render(); return } state.sessions.push({ id: Date.now(), key: w.key, mode: state.mode, title: w.title, phase: progression().label, cycle: progression().cycle + 1, duration, notes: String(f.get('notes') || '').slice(0, 500), logs, date: new Date().toISOString() }) } persist(); state.modal = null; render() } };
+        const app = { go(view) { state.view = view; state.mobile = false; render(); window.scrollTo({ top: 0, behavior: 'smooth' }) }, select(key) { state.selected = key; this.go('workouts') }, setMode(mode) { if (mode !== 'mass' && mode !== 'lean') return; state.mode = mode; state.selected = 'a'; persist(); render() }, toggleMenu() { state.mobile = !state.mobile; render() }, toggleTheme() { state.theme = state.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = state.theme; persist(); render() }, open(type) { state.error = ''; state.modal = type; render() }, close() { state.modal = null; state.error = ''; render() }, remove(type, id) { if (!confirm('Excluir este registro?')) return; if (type === 'weight') state.weights = state.weights.filter(x => x.id !== id); else state.sessions = state.sessions.filter(x => x.id !== id); persist(); render() }, uploadPhoto(kind) { if (kind !== 'before' && kind !== 'after') return; document.getElementById(`photo-${kind}`)?.click() }, async savePhoto(event, kind) { if (kind !== 'before' && kind !== 'after') return; const file = event.target.files?.[0]; event.target.value = ''; if (!file) return; if (!file.type.startsWith('image/')) { alert('Selecione uma imagem JPG, PNG ou WebP.'); return } if (file.size > 20 * 1024 * 1024) { alert('Escolha uma imagem de até 20 MB.'); return } try { let image; if (typeof createImageBitmap === 'function') image = await createImageBitmap(file); else image = await new Promise((resolve, reject) => { const url = URL.createObjectURL(file), img = new Image(); img.onload = () => { URL.revokeObjectURL(url); resolve(img) }; img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('Imagem inválida')) }; img.src = url }); const maxSide = 1100, scale = Math.min(1, maxSide / Math.max(image.width, image.height)), canvas = document.createElement('canvas'); canvas.width = Math.max(1, Math.round(image.width * scale)); canvas.height = Math.max(1, Math.round(image.height * scale)); const context = canvas.getContext('2d'); if (!context) throw new Error('Canvas indisponível'); context.fillStyle = '#ffffff'; context.fillRect(0, 0, canvas.width, canvas.height); context.drawImage(image, 0, 0, canvas.width, canvas.height); image.close?.(); const data = canvas.toDataURL('image/jpeg', 0.72), previous = state.photos[kind]; state.photos[kind] = { data, date: new Date().toISOString() }; if (!persist()) { state.photos[kind] = previous; return } render() } catch { alert('Não foi possível ler esta foto. Tente uma imagem JPG, PNG ou WebP.') } }, removePhoto(kind) { if (kind !== 'before' && kind !== 'after' || !state.photos[kind] || !confirm('Remover esta foto da evolução?')) return; const previous = state.photos[kind]; state.photos[kind] = null; if (!persist()) state.photos[kind] = previous; render() }, submit(event) { event.preventDefault(); const f = new FormData(event.target), type = state.modal; state.error = ''; if (type === 'profile') { const name = String(f.get('name') || '').trim().slice(0, 60), height = Number(f.get('height')), start = Number(f.get('start')), target = Number(f.get('target')), goal = Number(f.get('goal')), experience = String(f.get('experience') || ''); if (!name || height < 100 || height > 230 || start < 30 || start > 350 || target < 30 || target > 350 || goal < 1 || goal > 7 || !['yes', 'no'].includes(experience)) { state.error = 'Confira os dados do seu perfil e informe se você já treina.'; render(); return } if (!state.profile) state.weights.push({ id: Date.now(), weight: start, date: localDate() }); state.profile = { name, height, start, target, goal, experience } } else if (type === 'weight') { const weight = Number(f.get('weight')), date = String(f.get('date') || ''); if (weight < 30 || weight > 350 || !/^\d{4}-\d{2}-\d{2}$/.test(date) || date > localDate()) { state.error = 'Informe um peso e uma data válidos.'; render(); return } state.weights.push({ id: Date.now(), weight, date }) } else if (type === 'session') { const w = selectedWorkout(), duration = Number(f.get('duration')), logs = w.exercises.map((e, i) => ({ name: e[0], sets: Number(f.get('sets-' + i)), reps: Number(f.get('reps-' + i)), weight: Number(f.get('load-' + i)) })); if (duration < 1 || duration > 300 || logs.some(x => x.sets < 1 || x.sets > 20 || x.reps < 1 || x.reps > 100 || x.weight < 0 || x.weight > 500)) { state.error = 'Confira os dados do treino.'; render(); return } state.sessions.push({ id: Date.now(), key: w.key, mode: state.mode, title: w.title, phase: progression().label, cycle: progression().cycle + 1, duration, notes: String(f.get('notes') || '').slice(0, 500), logs, date: new Date().toISOString() }) } persist(); state.modal = null; render() } };
         window.app = app; render();
     </script>
 </body>
